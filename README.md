@@ -5,3 +5,11 @@ https://github.com/Hieupham0012/Wireless-Keyboard-User-Guide
 
 futher clean the repo
 fix github action warning
+rename shield
+
+learn shield
+
+ask claude to check
+- github workflow
+- miryoku
+- sofle.conf
