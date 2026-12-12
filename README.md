@@ -2,3 +2,6 @@
 https://github.com/Hieupham0012/Guide_Dongle_firmware_Corne_Sofle
 https://github.com/Hieupham0012/KEYMAP-ZMK_GUIDE_Cornev4_Soflev4
 https://github.com/Hieupham0012/Wireless-Keyboard-User-Guide
+
+futher clean the repo
+fix github action warning
