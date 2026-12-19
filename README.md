@@ -13,3 +13,4 @@ ask claude to check
 - github workflow
 - miryoku
 - sofle.conf
+- fix github action warning
